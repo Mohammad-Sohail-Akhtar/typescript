@@ -1,0 +1,241 @@
+/* @import "tailwindcss"; */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.heading{
+    color: rgb(6, 109, 26);
+    margin-left: 600px;
+    margin-top: 24px;
+}
+.buttons{
+    border: 1px solid red;
+    height: 100px;
+}
+.navi {
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  /* margin-top: 12px; */
+  padding: 15px 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  /* border-bottom-left-radius: 25px; */
+  /* border-bottom-right-radius: 25px; */
+}
+
+.navigatiion {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 0;
+  padding: 0;
+}
+
+.navigatiion li a {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  text-transform: uppercase;
+  position: relative;
+  padding: 5px 0;
+  transition: all 0.3s ease;
+}
+
+.navigatiion li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 3px;
+  background-color: #ffffff;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.navigatiion li a:hover::after {
+  width: 100%;
+}
+
+.navigatiion li a:hover {
+  color: #e0e0e0;
+  transform: translateY(-2px);
+}
+
+
+.main{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin: 12px;
+    padding: 12px;
+    gap: 12px;
+}
+.main-div{
+    display: flex;
+    border-radius: 2px;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 5px;
+    margin: 5px;
+    border:  1px solid rgb(254, 250, 250);
+    height: 200px;
+    width: 350px;
+    box-shadow: 0px 0px 5px rgb(197, 186, 186);
+}
+
+.tags{
+    display: flex;
+    margin-left: 12px;
+    gap: 24px;
+    list-style: none;
+}
+.dialog .serial{
+    background-color: red;
+    height: 32px;
+    width: 32px;
+    border-radius: 50%;
+    /* margin-left: 12px; */
+}
+
+
+.recipe {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin: 12px;
+    padding: 12px;
+    gap: 12px;
+}
+.recipe img{
+    width: 100%;
+  height: 100%;
+  object-fit: cover;    /* ✅ this is the key line */
+  display: block;
+  
+}
+
+.main-recipe{
+     display: flex;
+    border-radius: 2px;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 5px;
+    margin: 5px;
+    border:  1px solid rgb(254, 250, 250);
+    height: 250px;
+    width: 350px;
+    box-shadow: 0px 0px 5px rgb(197, 186, 186);
+    background: rgb(237, 233, 233);
+}
+.main-recipe h3{
+    margin-top: 12px;
+    margin-left: 100px;
+}
+.main-recipe Button{
+    margin-top: 12px;
+}
+.page{
+    /* margin-top: 120px; */
+    position: absolute;
+    /* bottom: 1px; */
+    left: 180px;
+}
+
+.showrecipe{
+    width: 100%;
+  height: 100%;
+  object-fit: cover;    /* ✅ this is the key line */
+  display: block;
+}
+.showrecipemain{
+     display: flex;
+    /* border-radius: 2px; */
+    /* justify-content: space-between; */
+    /* flex-direction: column; */
+    /* padding: 5px; */
+    margin: 5px;
+    /* border-radius: 50%; */
+    /* border:  1px solid rgb(254, 250, 250); */
+    /* height: 250px; */
+    /* width: 350px; */
+    /* box-shadow: 0px 0px 5px rgb(197, 186, 186); */
+    /* background: rgb(237, 233, 233); */
+}
+.showrecipemain img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+.showrecipemain h3{
+    margin-left: 12px;
+}
+.rating{
+    margin-left: 120px;
+    position: relative;
+    top: -75px;
+
+}
+.recipe-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* 🔹 ensures equal column widths */
+  margin-top: 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.recipe-table th,
+.recipe-table td {
+  vertical-align: top;
+  padding: 16px;
+  width: 50%; /* 🔹 equal width */
+}
+
+/* Vertical divider between columns */
+.recipe-table td:first-child {
+  border-right: 2px solid #ccc;
+}
+
+/* Headings */
+.recipe-table h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* List styling */
+.ingredients ul,
+.instructions ol {
+  margin: 0;
+  padding-left: 20px;
+  list-style-position: outside;
+}
+
+/* Uniform height + scroll if needed */
+.recipe-table td {
+  height: 400px; /* or auto if you want dynamic */
+  overflow-y: auto;
+}
+
+/* Better readability */
+.ingredients li,
+.instructions li {
+  margin-bottom: 6px;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+/* Optional subtle hover */
+.recipe-table li:hover {
+  color: #1976d2;
+  transition: color 0.2s ease-in;
+}
+
+
+
+
